@@ -19,9 +19,9 @@ function sendToWhatsApp() {
     }
 
     const whatsappMessage =
-        "================%0A" +
+        "=====================%0A" +
         "       FORM BOOKING%0A" +
-        "================%0A" +
+        "=====================%0A" +
         "Layanan : " + service + "%0A" +
         "Tanggal : " + date + "%0A" +
         "Waktu   : " + time + "%0A" +

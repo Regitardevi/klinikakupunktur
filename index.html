@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klinik Akupunktur Sehat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Klinik Akupunktur Sehat</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#team">Tim</a></li>
+                    <li><a href="#gallery">Pasien Kami</a></li>
+                    <li><a href="#location">Lokasi</a></li>
+                </ul>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Selamat Datang di Klinik Akupunktur Sehat</h2>
+            <p>Pengobatan tradisional Cina untuk kesehatan tubuh dan pikiran Anda.</p>
+            <a href="#booking" class="btn">Jadwalkan Konsultasi</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Kami</h2>
+            <p>Klinik Akupunktur Sehat adalah pusat pengobatan alternatif yang fokus pada akupunktur untuk mengatasi berbagai masalah kesehatan seperti nyeri, stres, dan gangguan tidur. Kami menggunakan teknik tradisional yang aman dan efektif.</p>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <section id="about" class="about fade-in"></section>
+        <div class="container">
+            <h2>Booking Online via WhatsApp</h2>
+            <p>Isi detail di bawah dan klik "Kirim via WhatsApp" untuk booking cepat.</p>
+            <form id="bookingForm">
+                <input type="text" id="name" placeholder="Nama" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="phone" placeholder="Telepon" required>
+                <select id="service" required>
+                    <option value="">Pilih Layanan</option>
+                    <option value="Akupunktur Nyeri">Akupunktur Nyeri</option>
+                    <option value="Akupunktur Stres">Akupunktur Stres</option>
+                    <option value="Akupunktur Umum">Akupunktur Umum</option>
+                </select>
+                <input type="date" id="date" required>
+                <input type="time" id="time" required>
+                <textarea id="message" placeholder="Pesan tambahan"></textarea>
+                <button type="button" class="btn" onclick="sendToWhatsApp()">Kirim via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/300x200?text=Akupunktur+Nyeri" alt="Akupunktur Nyeri">
+                    <h3>Akupunktur untuk Nyeri</h3>
+                    <p>Mengatasi nyeri punggung, leher, dan sendi dengan jarum steril.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/300x200?text=Akupunktur+Stres" alt="Akupunktur Stres">
+                    <h3>Akupunktur untuk Stres</h3>
+                    <p>Meredakan stres dan meningkatkan relaksasi.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/300x200?text=Akupunktur+Kesehatan" alt="Akupunktur Kesehatan">
+                    <h3>Akupunktur Umum</h3>
+                    <p>Pengobatan untuk kesehatan umum dan pencegahan penyakit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team">
+        <div class="container">
+            <h2>Terapis Kami</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200?text=Dr.+Ayu" alt="Rosi Mediyanah A.Md">
+                    <h3>Rosi Mediyanah A.Md</h3>
+                    <p>Spesialis Akupunktur dengan pengalaman 10 tahun.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200?text=Dr.+Budi" alt="Nabilah Sativa S.Tr.Ft.">
+                    <h3>Nabilah Sativa S.Tr.Ft.</h3>
+                    <p>Fisioterapi profesional pengalaman 3 tahun.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Pasien Kami</h2>
+            <p>Lihat beberapa pasien kami yang telah merasakan manfaat akupunktur.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Pasien+1" alt="Pasien 1">
+                    <div class="overlay">
+                        <p>"Akupunktur membantu nyeri punggung saya berkurang drastis!" - Ani</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Pasien+2" alt="Pasien 2">
+                    <div class="overlay">
+                        <p>"Saya merasa lebih rileks dan energik setelah sesi." - Budi</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Pasien+3" alt="Pasien 3">
+                    <div class="overlay">
+                        <p>"Pengobatan tradisional yang efektif dan aman." - Cici</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Pasien+4" alt="Pasien 4">
+                    <div class="overlay">
+                        <p>"Tim dokter sangat profesional. Rekomendasi!" - Dedi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="location" class="location">
+            <div class="container">
+                <h2>Lokasi Kami</h2>
+                <p>Kunjungi klinik kami di alamat berikut:</p>
+                <p><strong>Alamat:</strong> Jl. Sehat No. 123, Jakarta, Indonesia</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.816666!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x3d2ad6e1e0b9!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1690000000000!5m2!1sen!2sid" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Klinik Akupunktur Sehat. Semua hak dilindungi.</p>
+            <div class="footer-links">
+                <a href="tel:+62211234567" class="footer-link"><i class="fas fa-phone"></i> +62 21 1234 567</a>
+                <a href="https://www.instagram.com/klinikakupunktursehat" target="_blank" class="footer-link"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.facebook.com/klinikakupunktursehat" target="_blank" class="footer-link"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
